@@ -1,1 +1,1 @@
-                                         How To Vote and Rewards
+                                         How To Vote and theRewards
