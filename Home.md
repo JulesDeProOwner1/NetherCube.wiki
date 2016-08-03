@@ -6,4 +6,4 @@
 
 
 
-# [Contact](about us)                                  * [Staff](Staff) *  [Vote](HowToVote)*  [Shop](ranks)
+# [Contact](HowToCantactUs) * [Staff](Staff) *  [Vote](HowToVote)*  [Shop](ranks)* [Information](About us)
