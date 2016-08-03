@@ -1,4 +1,4 @@
-                                          Cantact
+                                          Contact
 If you have any questions or somehing els to say.
 Can you contact us on skype
 
