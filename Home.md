@@ -1,6 +1,6 @@
                                              Welcome to the NetherCube site
 
-
+                                         Us Ip/adress nethercube.mcpe.me port 19132
 
 
 
