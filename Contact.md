@@ -1,5 +1,5 @@
                                        Information
-We are a Windows server and that is great,because we can do things what other servers can't do. Us mission is to by a good server where evrybady is welcome and have fun. but we are hard to hackers or spammers it don't make out how they hack/spam we are ban them for ever! 
+We are a Windows server and that is great,because we can do things what other servers can't do. Us mission is to by a good server where everybady is welcome and have fun. but we are hard to hackers or spammers it don't make out how they hack/spam we are ban them for ever! 
 
 
 
