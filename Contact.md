@@ -7,7 +7,7 @@ We are a Windows server and that is great,because we can do things what other se
 
 If you have any questions/Tips or somehing els to say. Can you contact us on Skype.
 
-1 (Creator) 2 Jules Willemsen (StaffMember) 3 Giel.Willemsen (StaffMember)
+1 Wesley van neck(Creator) 2 Jules Willemsen (StaffMember) 3 Giel.Willemsen (StaffMember)
 
 We are trying to by the most on the time online. and anwser al your questions
 
