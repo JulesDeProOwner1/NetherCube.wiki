@@ -4,4 +4,6 @@
 
 
 
-[Conact](about us)
+
+
+# [Contact](about us)                                  * [Staff](Staff) *  [Vote](HowToVote)*  [Shop](ranks)
