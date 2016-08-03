@@ -1,5 +1,5 @@
                                           Contact
-If you have any questions or somehing els to say.
+If you have any questions/Tips or somehing els to say.
 Can you contact us on skype
 
 1                 (Creator)
